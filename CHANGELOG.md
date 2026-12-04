@@ -4,7 +4,9 @@
 🇬🇧 This document lists the main updates to the **MuseRadio** project across its stable and patch releases, available on [GitHub](https://github.com/afer92/MuseRadio/releases).
 
 ---
+
 [Unreleased]: https://github.com/afer92/MuseRadio/compare/v1.0.5...HEAD
+
 ---
 
 ## [v1.0.5] - 2026-11-26
@@ -21,7 +23,9 @@
 * **Full Infrared Remote Control (`GPIO47`, NEC)**: Preset and station navigation, `Bin` key for clock return, and red button double-press safe reboot.
 * **Audio Feedback & Documentation**: Permanent `CASQUE` headphone indicator, ESPHome minimal package (`examples/raspiaudio-minimal.yaml`), bilingual web installer, remote diagrams, and solar prerequisites (`secrets.yaml`).
 ---
+
 [v1.0.5]: https://github.com/afer92/MuseRadio/compare/v1.0.4...v1.0.5
+
 ---
 
 ## [v1.0.4] - 2026-11-25
@@ -37,7 +41,9 @@
 * **Audio Feedback & Package**: Permanent `CASQUE` indicator, `examples/raspiaudio-minimal.yaml`, and bilingual Web Installer.
 
 ---
+
 [v1.0.4]: https://github.com/afer92/MuseRadio/compare/v1.0.3...v1.0.4
+
 ---
 
 ## [v1.0.3] - 2026-11-25
@@ -51,7 +57,9 @@
 * **Web Installer**: Redesigned GitHub Pages flasher with a bilingual EN / FR interface.
 
 ---
+
 [v1.0.3]: https://github.com/afer92/MuseRadio/compare/v1.0.2...v1.0.3
+
 ---
 
 ## [v1.0.2] - 2026-11-24
@@ -64,6 +72,10 @@
 
 ---
 
+[v1.0.2]: https://github.com/afer92/MuseRadio/compare/v1.0.1...v1.0.2
+
+---
+
 ## [v1.0.1] - 2026-11-23
 
 ### 🇫🇷 Français
@@ -73,7 +85,9 @@
 * **Automation**: Automated binary (`.bin`) builds setup for browser-based flashing.
 
 ---
+
 [v1.0.1]: https://github.com/afer92/MuseRadio/compare/v1.0.0...v1.0.1
+
 ---
 
 ## [v1.0.0] - 2026-11-23
