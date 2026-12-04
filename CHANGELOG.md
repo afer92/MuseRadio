@@ -1,7 +1,7 @@
 # Changelog
 
-🇫🇷 Ce document répertorie les principales évolutions du projet **MuseRadio** pour ses versions stables et correctives, disponible sur [GitHub](https://github.com).  
-🇬🇧 This document lists the main updates to the **MuseRadio** project across its stable and patch releases, available on [GitHub](https://github.com).
+🇫🇷 Ce document répertorie les principales évolutions du projet **MuseRadio** pour ses versions stables et correctives, disponible sur [GitHub](https://github.com/afer92/MuseRadio/releases).  
+🇬🇧 This document lists the main updates to the **MuseRadio** project across its stable and patch releases, available on [GitHub](https://github.com/afer92/MuseRadio/releases).
 
 ---
 
