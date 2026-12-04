@@ -5,7 +5,7 @@
 
 ---
 
-[Unreleased]: https://github.com/afer92/MuseRadio/compare/v1.0.5...HEAD
+## [Unreleased]
 
 ---
 
@@ -22,9 +22,6 @@
 * **Microphone Mute Control**: Home Assistant switch and long-press (≥ 1 s) physical toggle on left rotary encoder (`GPIO45`).
 * **Full Infrared Remote Control (`GPIO47`, NEC)**: Preset and station navigation, `Bin` key for clock return, and red button double-press safe reboot.
 * **Audio Feedback & Documentation**: Permanent `CASQUE` headphone indicator, ESPHome minimal package (`examples/raspiaudio-minimal.yaml`), bilingual web installer, remote diagrams, and solar prerequisites (`secrets.yaml`).
----
-
-[v1.0.5]: https://github.com/afer92/MuseRadio/compare/v1.0.4...v1.0.5
 
 ---
 
@@ -42,10 +39,6 @@
 
 ---
 
-[v1.0.4]: https://github.com/afer92/MuseRadio/compare/v1.0.3...v1.0.4
-
----
-
 ## [v1.0.3] - 2026-11-25
 
 ### 🇫🇷 Français
@@ -55,10 +48,6 @@
 ### 🇬🇧 English
 * **Smart Clock (`clockP`) & Volume**: 60 s idle activation, solar-based astronomical brightness (75% day / 25% night), direct Web Radio navigation, and 20% initial volume cap.
 * **Web Installer**: Redesigned GitHub Pages flasher with a bilingual EN / FR interface.
-
----
-
-[v1.0.3]: https://github.com/afer92/MuseRadio/compare/v1.0.2...v1.0.3
 
 ---
 
@@ -72,10 +61,6 @@
 
 ---
 
-[v1.0.2]: https://github.com/afer92/MuseRadio/compare/v1.0.1...v1.0.2
-
----
-
 ## [v1.0.1] - 2026-11-23
 
 ### 🇫🇷 Français
@@ -83,10 +68,6 @@
 
 ### 🇬🇧 English
 * **Automation**: Automated binary (`.bin`) builds setup for browser-based flashing.
-
----
-
-[v1.0.1]: https://github.com/afer92/MuseRadio/compare/v1.0.0...v1.0.1
 
 ---
 
@@ -99,3 +80,11 @@
 ### 🇬🇧 English
 * **Dual Radio Modes & Assistant**: Music Assistant integration alongside standalone MP3 Web Radio mode, local wake word detection (`microWakeWord`), and Home Assistant Assist support (`temporary_assist`).
 * **UI & Hardware**: ST7789V 320×240 display, ES8388 volume curve, headphone detection, 22-point battery curve, and NEC IR remote support.
+
+[Unreleased]: https://github.com/afer92/MuseRadio/compare/v1.0.5...HEAD
+[v1.0.5]: https://github.com/afer92/MuseRadio/compare/v1.0.4...v1.0.5
+[v1.0.4]: https://github.com/afer92/MuseRadio/compare/v1.0.3...v1.0.4
+[v1.0.3]: https://github.com/afer92/MuseRadio/compare/v1.0.2...v1.0.3
+[v1.0.2]: https://github.com/afer92/MuseRadio/compare/v1.0.1...v1.0.2
+[v1.0.1]: https://github.com/afer92/MuseRadio/compare/v1.0.0...v1.0.1
+[v1.0.0]: https://github.com/afer92/MuseRadio/releases/tag/v1.0.0
