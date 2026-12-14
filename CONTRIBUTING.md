@@ -1,6 +1,6 @@
 # 🤝 Contributing to MuseRadio / Contribuer à MuseRadio
 
-🌐 **English** | **Français**
+🌐 [**English**](#-english) | [**Français**](#-français)
 
 ---
 
