@@ -1,0 +1,73 @@
+name: 🐛 Rapport de bug / Bug Report
+description: Signaler un dysfonctionnement sur le firmware MuseRadio / Report a bug or issue with MuseRadio firmware
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        🇫🇷 Merci de prendre le temps de signaler ce problème. Remplissez un maximum d'informations ci-dessous pour nous aider à le reproduire.
+        🇬🇧 Thank you for taking the time to report this issue. Please fill in as much detail as possible below to help us reproduce it.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 📝 Description du problème / Problem Description
+      description: Décrivez clairement ce qui se passe et ce que vous attendiez / Clearly describe what happened and what you expected to happen.
+      placeholder: Ex. Lors de l'appui sur le bouton 4, la Web Radio ne démarre pas après une session Music Assistant...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: 🧩 Fonctionnalité concernée / Affected Component
+      options:
+        - "Music Assistant (Sendspin / Boutons 1–3)"
+        - "Web Radio autonome / Standalone Web Radio (Bouton 4 / stations.yaml)"
+        - "Assistant Vocal / Voice Assistant (microWakeWord / Assist)"
+        - "Écran & Interface / Display & UI (ST7789V / Horloge / Météo)"
+        - "Audio & Matériel / Audio & Hardware (ES8388 / Casque / Batterie / IR)"
+        - "Installation / Compilation ESPHome / Flash Web"
+        - "Autre / Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 🔄 Étapes pour reproduire / Steps to Reproduce
+      description: Indiquez la séquence exacte d'actions / List the exact steps to trigger the issue.
+      value: |
+        1. 
+        2. 
+        3. 
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: ⚙️ Environnement & Versions / Environment & Versions
+      description: Précisez vos versions logicielles et votre mode d'installation / Specify your software versions and installation method.
+      value: |
+        - **Version MuseRadio / Release :** (ex. v1.x.x ou `main`)
+        - **Méthode d'installation / Install method :** (Flash navigateur / Package distant / YAML local)
+        - **Version ESPHome :** (ex. 2026.11.x)
+        - **Version Home Assistant :** (ex. 2026.11.x)
+        - **Version Music Assistant :** (si applicable)
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 📋 Logs ESPHome / ESPHome Logs
+      description: Copiez-collez les logs pertinents de la console ESPHome (masquez vos mots de passe/SSID) / Paste relevant ESPHome logs (redact passwords/SSIDs).
+      render: shell
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: 📸 Captures d'écran ou contexte supplémentaire / Screenshots or Additional Context
+      description: Ajoutez des photos de l'écran de la radio ou toute autre information utile / Add photos of the radio screen or any other helpful details.
