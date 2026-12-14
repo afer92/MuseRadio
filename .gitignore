@@ -13,9 +13,9 @@ build/
 **/build/
 managed_components/
 
-# Fichiers binaires et firmwares compilés
+# Fichiers binaires et firmwares compilés (sauf ceux publiés pour le flash Web dans docs/)
 *.bin
-!docs/firmware.factory.bin
+!docs/*.bin
 *.elf
 *.map
 *.ota
