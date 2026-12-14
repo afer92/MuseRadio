@@ -90,11 +90,18 @@ Organize your files in `/config/esphome/` to include the main config (`Raspiaudi
 /config/esphome/
 ├── Raspiaudio.yaml
 ├── secrets.yaml
-├── common/base_text_sensor.yaml
-├── docs/screen.jpg
-├── examples/raspiaudio-minimal.yaml
-├── stations/stations.yaml
-└── images/ (Raspiaudio.png, WFWW.png, W.png, LISTEN.png, ANSWER.png, mute_mic.png, mute_speaker.png)
+├── common/
+│   └── base_text_sensor.yaml
+├── stations/
+│   └── stations.yaml
+└── images/
+    ├── ANSWER.png
+    ├── LISTEN.png
+    ├── Raspiaudio.png
+    ├── W.png
+    ├── WFWW.png
+    ├── mute_mic.png
+    └── mute_speaker.png
 ```
 
 
@@ -313,11 +320,18 @@ Placez les fichiers dans `/config/esphome/` en conservant cette structure :
 /config/esphome/
 ├── Raspiaudio.yaml
 ├── secrets.yaml
-├── common/base_text_sensor.yaml
-├── docs/screen.jpg
-├── examples/raspiaudio-minimal.yaml
-├── stations/stations.yaml
-└── images/ (Raspiaudio.png, WFWW.png, W.png, LISTEN.png, ANSWER.png, mute_mic.png, mute_speaker.png)
+├── common/
+│   └── base_text_sensor.yaml
+├── stations/
+│   └── stations.yaml
+└── images/
+    ├── ANSWER.png
+    ├── LISTEN.png
+    ├── Raspiaudio.png
+    ├── W.png
+    ├── WFWW.png
+    ├── mute_mic.png
+    └── mute_speaker.png
 ```
 
 ### 3. Configuration de `secrets.yaml`
