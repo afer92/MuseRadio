@@ -1,0 +1,48 @@
+name: ✨ Suggestion d'amélioration / Feature Request
+description: Proposer une nouvelle fonctionnalité ou une amélioration / Suggest a new feature or enhancement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        🇫🇷 Vous avez une idée pour améliorer **MuseRadio** ? Partagez-la ici !
+        🇬🇧 Have an idea to improve **MuseRadio**? Share it here!
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 🎯 Catégorie / Category
+      options:
+        - "📻 Nouvelle station Web Radio (stations/stations.yaml)"
+        - "🎵 Intégration Music Assistant / Audio"
+        - "🎙️ Assistant Vocal / microWakeWord"
+        - "🎨 Interface graphique / Écran ST7789V / Horloge"
+        - "🎛️ Contrôles physiques / Télécommande IR"
+        - "📚 Documentation / Installation"
+        - "Autre / Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 🤔 Quel besoin cette idée résout-elle ? / What problem or need does this solve?
+      description: Expliquez le contexte d'utilisation ou la limitation actuelle / Explain the use case or current limitation.
+      placeholder: Ex. J'aimerais pouvoir afficher le titre du morceau défilant plus lentement ou ajouter une station francophone...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: 💡 Solution envisagée / Proposed Solution
+      description: Décrivez comment vous imaginez le fonctionnement de cette nouveauté / Describe how you envision this feature working.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 🔄 Alternatives ou contraintes matérielles / Alternatives or Hardware Constraints
+      description: Avez-vous envisagé d'autres approches ? (Note : l'ESP32-S3 a des contraintes mémoire/CPU lors du décodage audio) / Have you considered alternative solutions?
