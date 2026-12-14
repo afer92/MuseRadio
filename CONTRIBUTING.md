@@ -10,13 +10,13 @@ Thank you for your interest in improving **MuseRadio**! Contributions of all kin
 
 ### 1. How to Contribute
 
-* **Report a Bug:** Open an [Issue](https://github.com) describing the problem, your ESPHome version, and relevant serial/API logs.
-* **Suggest a Feature or Station:** Open an issue to discuss new ideas before submitting large changes.
+* **Report a Bug:** Open a [Bug Report](https://github.com) using our dedicated template, describing the problem, your ESPHome version, and relevant serial/API logs.
+* **Suggest a Feature or Station:** Open a [Feature Request](https://github.com) to discuss new ideas before submitting large changes.
 * **Submit a Pull Request (PR):**
   1. Fork the repository.
   2. Create a new branch (`git checkout -b feature/my-improvement`).
   3. Make your changes and test them on your **Raspiaudio Radio (ESP32-S3)** hardware.
-  4. Commit your changes with clear messages and open a Pull Request.
+  4. Commit your changes with clear messages and open a Pull Request by filling out the provided PR checklist (`.github/PULL_REQUEST_TEMPLATE.md`).
 
 ### 2. Adding or Updating Web Radio Stations
 
@@ -27,9 +27,10 @@ If you want to suggest updates to `stations/stations.yaml`:
 ### 3. Security & Code Guidelines
 
 * **Never commit real credentials:** Do not include your personal Wi-Fi SSIDs, passwords, or API keys in `secrets.yaml` or `Raspiaudio.yaml`.
-* **ESPHome Validation:** Before submitting a PR, please verify that your configuration compiles cleanly using:
+* **ESPHome Validation:** Before submitting a PR, please verify that your configuration validates and compiles cleanly using:
   ```bash
   esphome config Raspiaudio.yaml
+  esphome compile Raspiaudio.yaml
   ```
 
 ---
@@ -40,13 +41,13 @@ Merci pour votre intérêt et votre aide pour améliorer **MuseRadio** ! Toutes 
 
 ### 1. Comment contribuer
 
-* **Signaler un bug :** Ouvrez une [Issue](https://github.com) en décrivant le problème rencontré, votre version d'ESPHome ainsi que les journaux (logs) pertinents.
-* **Proposer une fonctionnalité :** Ouvrez une issue pour discuter de votre idée avant de développer des modifications importantes.
+* **Signaler un bug :** Ouvrez un [Rapport de bug](https://github.com) via notre formulaire dédié en décrivant le problème rencontré, votre version d'ESPHome ainsi que les journaux (logs) pertinents.
+* **Proposer une fonctionnalité :** Ouvrez une [Suggestion d'amélioration](https://github.com) pour discuter de votre idée avant de développer des modifications importantes.
 * **Soumettre une Pull Request (PR) :**
   1. Faites un *Fork* du dépôt.
   2. Créez une branche dédiée (`git checkout -b feature/mon-amelioration`).
   3. Effectuez vos modifications et testez-les sur votre carte **Raspiaudio Radio (ESP32-S3)**.
-  4. Envoyez vos commits avec des messages clairs et ouvrez une *Pull Request*.
+  4. Envoyez vos commits avec des messages clairs et ouvrez une *Pull Request* en complétant la liste de vérification proposée (`.github/PULL_REQUEST_TEMPLATE.md`).
 
 ### 2. Ajouter ou modifier des stations Web Radio
 
@@ -57,7 +58,8 @@ Si vous proposez des modifications dans `stations/stations.yaml` :
 ### 3. Sécurité et bonnes pratiques
 
 * **Ne publiez jamais vos identifiants :** Veillez à ne jamais inclure vos vrais identifiants Wi-Fi ou clés API dans `secrets.yaml` ou `Raspiaudio.yaml`.
-* **Validation ESPHome :** Avant de soumettre une *Pull Request*, vérifiez que la configuration compile sans erreur avec la commande :
+* **Validation ESPHome :** Avant de soumettre une *Pull Request*, vérifiez que la configuration est valide et compile sans erreur avec les commandes :
   ```bash
   esphome config Raspiaudio.yaml
+  esphome compile Raspiaudio.yaml
   ```
