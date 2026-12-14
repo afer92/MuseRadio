@@ -10,8 +10,8 @@ Thank you for your interest in improving **MuseRadio**! Contributions of all kin
 
 ### 1. How to Contribute
 
-* **Report a Bug:** Open a [Bug Report](https://github.com) using our dedicated template, describing the problem, your ESPHome version, and relevant serial/API logs.
-* **Suggest a Feature or Station:** Open a [Feature Request](https://github.com) to discuss new ideas before submitting large changes.
+* **Report a Bug:** Open a [Bug Report](https://github.com/afer92/MuseRadio/issues/new?template=bug_report.yml) using our dedicated template, describing the problem, your ESPHome version, and relevant serial/API logs.
+* **Suggest a Feature or Station:** Open a [Feature Request](https://github.com/afer92/MuseRadio/issues/new?template=feature_request.yml) to discuss new ideas before submitting large changes.
 * **Submit a Pull Request (PR):**
   1. Fork the repository.
   2. Create a new branch (`git checkout -b feature/my-improvement`).
@@ -41,8 +41,8 @@ Merci pour votre intérêt et votre aide pour améliorer **MuseRadio** ! Toutes 
 
 ### 1. Comment contribuer
 
-* **Signaler un bug :** Ouvrez un [Rapport de bug](https://github.com) via notre formulaire dédié en décrivant le problème rencontré, votre version d'ESPHome ainsi que les journaux (logs) pertinents.
-* **Proposer une fonctionnalité :** Ouvrez une [Suggestion d'amélioration](https://github.com) pour discuter de votre idée avant de développer des modifications importantes.
+* **Signaler un bug :** Ouvrez un [Rapport de bug](https://github.com/afer92/MuseRadio/issues/new?template=bug_report.yml) via notre formulaire dédié en décrivant le problème rencontré, votre version d'ESPHome ainsi que les journaux (logs) pertinents.
+* **Proposer une fonctionnalité :** Ouvrez une [Suggestion d'amélioration](https://github.com/afer92/MuseRadio/issues/new?template=feature_request.yml) pour discuter de votre idée avant de développer des modifications importantes.
 * **Soumettre une Pull Request (PR) :**
   1. Faites un *Fork* du dépôt.
   2. Créez une branche dédiée (`git checkout -b feature/mon-amelioration`).
